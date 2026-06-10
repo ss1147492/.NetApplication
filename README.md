@@ -1,2 +1,2 @@
-# .NetApplication
-.Net applicaiton repository
+# .NET Applications
+.NET applications repository
